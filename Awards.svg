@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <!-- Award Gradient: From Bright Gold to Sophisticated Gray -->
+    <linearGradient id="awardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <!-- Bright Gold (Top Left) -->
+      <stop offset="0%" stop-color="#FFD700" />
+      <!-- Warm Gold (Middle) -->
+      <stop offset="50%" stop-color="#E6C200" />
+      <!-- Premium Gray (Bottom Right) -->
+      <stop offset="100%" stop-color="#8E8E93" />
+    </linearGradient>
+    
+    <!-- Mask to cut out the "Link" icon and eye from the fish body -->
+    <mask id="linkCutout">
+      <rect width="100" height="100" fill="white" />
+      <!-- Link ring 1 (Bottom) -->
+      <rect x="25" y="48" width="38" height="14" rx="7" transform="rotate(35 44 55)" fill="none" stroke="black" stroke-width="7" />
+      <!-- Link ring 2 (Top) -->
+      <rect x="36" y="36" width="38" height="14" rx="7" transform="rotate(35 55 43)" fill="none" stroke="black" stroke-width="7" />
+      <!-- Fish eye -->
+      <circle cx="82" cy="35" r="3" fill="black" />
+    </mask>
+  </defs>
+  
+  <!-- Main Bread Fish shape filled with the award gradient -->
+  <path d="M 10,60 
+           C 10,30 50,10 80,20 
+           C 100,30 95,65 75,80 
+           C 50,100 15,85 10,60 Z" 
+        fill="url(#awardGrad)" 
+        mask="url(#linkCutout)" />
+</svg>
