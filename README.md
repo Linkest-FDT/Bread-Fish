@@ -56,5 +56,5 @@ When designing materials for Linkest Foundation, please adhere to the official b
 ---
 <p align="center">
   <b>Link this galaxy, with your content.</b><br>
-  <i>© Linkest Foundation. All rights reserved.</i>
+  <i>© CLARE-XHL. All rights reserved.</i>
 </p>
