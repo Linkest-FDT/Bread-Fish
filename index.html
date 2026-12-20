@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bread Fish™ — Linkest Foundation Brand Assets</title>
+<meta name="description" content="Public Bread Fish brand marks and artwork of the Linkest Foundation, licensed under CC BY-NC-SA 4.0.">
+
+<!-- SEO and Social Meta -->
+<meta property="og:title" content="Bread Fish™ | Linkest Foundation">
+<meta property="og:description" content="Bread Fish brand assets: public SVG marks, license and legal notice.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://breadfish.linkest.org/">
+
+<style>
+/* ============================================================
+   breadfish.linkest.org — Linkest Foundation Bread Fish Brand Assets
+   Visual: neutral gray soft gradient (light gray / white / pale gray)
+   ============================================================ */
+
+:root {
+  --bg-top:    #f3f4f6;
+  --bg-mid:    #ffffff;
+  --bg-bottom: #f9fafb;
+
+  --brand:       #4b5563;
+  --brand-hover:  #6b7280;
+  --brand-deep:   #374151;
+  --brand-soft:   rgba(75, 85, 99, 0.12);
+
+  --ink:       #1f2937;
+  --ink-2:     #4b5563;
+  --ink-3:     #9ca3af;
+
+  --card:      rgba(255, 255, 255, 0.72);
+  --card-line: rgba(75, 85, 99, 0.14);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body { height: 100%; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+.bg-gradient {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background: linear-gradient(
+    to bottom,
+    var(--bg-top) 0%,
+    var(--bg-mid) 45%,
+    var(--bg-bottom) 100%
+  );
+}
+
+.bg-gradient::before,
+.bg-gradient::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.55;
+}
+.bg-gradient::before {
+  width: 560px; height: 560px;
+  top: -180px; left: -120px;
+  background: radial-gradient(circle, #e5e7eb, transparent 70%);
+}
+.bg-gradient::after {
+  width: 620px; height: 620px;
+  bottom: -220px; right: -160px;
+  background: radial-gradient(circle, #f3f4f6, transparent 70%);
+}
+
+.topbar {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--ink);
+  text-decoration: none;
+  min-width: 0;
+}
+
+/* Trademark symbol (TM) rendered as a raised superscript */
+.tm {
+  font-size: 0.62em;
+  font-weight: 700;
+  vertical-align: super;
+  margin-left: 2px;
+  color: var(--ink-2);
+}
+
+.brand-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.brand-mark {
+  height: 48px;
+  width: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.brand-mark .logo-svg { height: 48px; width: 48px; display: block; }
+
+.lang-switcher { position: relative; display: inline-block; }
+
+.lang-btn {
+  background: var(--brand-soft);
+  border: 1px solid var(--card-line);
+  color: var(--brand-deep);
+  padding: 7px 11px;
+  border-radius: 10px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: all .2s ease;
+  font-size: 13px;
+}
+.lang-btn:hover { background: rgba(75,85,99,.2); border-color: var(--brand); color: var(--brand-deep); }
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 100%;
+  margin-top: 8px;
+  background: var(--card);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--card-line);
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.18);
+  min-width: 150px;
+  z-index: 101;
+  max-height: 380px;
+  overflow-y: auto;
+}
+.dropdown-content.show { display: block; }
+.dropdown-content a {
+  display: block;
+  padding: 9px 16px;
+  font-size: 13px;
+  color: var(--ink);
+  cursor: pointer;
+  text-decoration: none;
+}
+.dropdown-content a:hover { background: var(--brand-soft); color: var(--brand-deep); }
+
+.machine-ast { font-size: 10px; color: var(--ink-3); margin-left: 2px; vertical-align: super; }
+
+.wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 8px 24px 80px;
+}
+
+header.hero {
+  text-align: center;
+  padding: 60px 0 36px;
+}
+
+.logo-mark {
+  width: 200px; height: 200px;
+  margin: 0 auto 18px;
+  display: grid;
+  place-items: center;
+  filter: drop-shadow(0 10px 24px rgba(75,85,99,.22));
+}
+.logo-mark .logo-svg { width: 200px; height: 200px; display: block; }
+
+h1 {
+  font-size: 30px;
+  letter-spacing: -0.01em;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: var(--ink-2);
+  font-size: 16px;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--brand-soft);
+  color: var(--brand-deep);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.hero-actions {
+  margin-top: 28px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.hero-actions .btn { text-decoration: none; }
+
+.panel {
+  margin-top: 40px;
+  background: var(--card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--card-line);
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 12px 40px rgba(75, 85, 99, 0.08);
+}
+
+.panel h2 {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.hint { color: var(--ink-3); font-size: 13px; margin-top: 10px; }
+
+/* Public asset grid: one card per published SVG mark */
+.asset-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+.asset-card {
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid var(--card-line);
+  border-radius: 16px;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.asset-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(75,85,99,.14);
+}
+.asset-card .asset-img {
+  width: 112px;
+  height: 112px;
+  display: grid;
+  place-items: center;
+}
+.asset-card .asset-img img { width: 100%; height: 100%; object-fit: contain; }
+.asset-card .asset-name { font-weight: 700; font-size: 15px; }
+.asset-card .asset-desc { color: var(--ink-2); font-size: 12.5px; }
+.asset-card .asset-file {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11.5px;
+  color: var(--ink-3);
+}
+
+/* Legal / license rows */
+.legal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.legal-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 14px 16px;
+  background: rgba(75, 85, 99, 0.06);
+  border: 1px solid var(--card-line);
+  border-radius: 14px;
+}
+.legal-item .legal-ico {
+  flex-shrink: 0;
+  width: 22px; height: 22px;
+  margin-top: 1px;
+  color: var(--brand-deep);
+}
+.legal-item .legal-body { flex: 1; }
+.legal-item .legal-title { font-weight: 700; font-size: 14px; color: var(--ink); }
+.legal-item .legal-desc { color: var(--ink-2); font-size: 13px; margin-top: 2px; }
+.legal-item .legal-desc a { color: var(--brand-deep); }
+.legal-item .legal-desc a:hover { color: var(--brand-hover); }
+
+.legal-note {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(75, 85, 99, 0.08);
+  border: 1px solid rgba(75, 85, 99, 0.2);
+  color: var(--ink-2);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+footer {
+  margin-top: 56px;
+  text-align: center;
+  color: var(--ink-3);
+  font-size: 13px;
+}
+footer a { color: var(--brand); text-decoration: none; }
+
+/* Powered-by attribution line under the copyright row */
+.powered-by {
+  margin-top: 10px;
+  font-size: 12px;
+}
+.powered-by a { color: var(--brand-deep); font-weight: 600; }
+.powered-by a:hover { color: var(--brand-hover); }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #4b5563, #6b7280);
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(75,85,99,.25);
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.btn:hover { transform: translateY(-1px); box-shadow: 0 12px 28px rgba(75,85,99,.32); }
+.btn.ghost {
+  background: transparent;
+  color: var(--brand-deep);
+  box-shadow: none;
+  border: 1px solid var(--card-line);
+}
+
+.footer-notice {
+  max-width: 960px;
+  margin: 24px auto 0;
+  padding: 0 24px 32px;
+  font-size: 12px;
+  color: var(--ink-3);
+}
+.footer-notice .ast { color: var(--brand-deep); font-weight: bold; }
+
+html[dir="rtl"] .topbar { flex-direction: row-reverse; }
+html[dir="rtl"] .brand { flex-direction: row-reverse; }
+html[dir="rtl"] .dropdown-content { right: auto; left: 0; }
+
+/* Mobile layout: keep the brand mark and title on one row, shrink the hero
+   logo so it never overflows or misaligns under the h1 */
+@media (max-width: 640px) {
+  .topbar {
+    padding: 14px 16px;
+    gap: 10px;
+    flex-wrap: nowrap;
+  }
+  .brand { font-size: 14px; gap: 8px; }
+  .brand-mark { height: 38px; width: 38px; flex-shrink: 0; }
+  .brand-mark .logo-svg { height: 38px; width: 38px; }
+  .lang-btn { padding: 6px 9px; font-size: 12px; flex-shrink: 0; }
+
+  header.hero { padding: 36px 0 24px; }
+  .logo-mark { width: 150px; height: 150px; margin-bottom: 14px; }
+  .logo-mark .logo-svg { width: 150px; height: 150px; }
+  h1 { font-size: 24px; }
+  .subtitle { font-size: 15px; }
+  .asset-grid { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
+}
+
+</style>
+</head>
+<body>
+
+<!-- Gradient backdrop: light gray -> white -> pale gray -->
+<div class="bg-gradient"></div>
+
+<!-- Top bar: brand mark + language switcher -->
+<header class="topbar">
+  <a href="/" class="brand">
+    <span class="brand-mark">
+      <!-- Draft graphic: current page's official mark -->
+      <img src="https://breadfish.linkest.org/Draft.svg" alt="Bread Fish" class="logo-svg" />
+    </span>
+    <span class="brand-name" data-i18n="brand">Bread Fish™ · Brand Assets</span>
+  </a>
+
+  <div class="lang-switcher">
+    <button class="lang-btn" aria-label="Choose Language" id="lang-btn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"></circle>
+        <line x1="2" y1="12" x2="22" y2="12"></line>
+        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+      </svg>
+    </button>
+    <div class="dropdown-content" id="lang-menu"></div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <header class="hero">
+    <div class="logo-mark">
+      <!-- Draft graphic (official mark, hero) -->
+      <img src="https://breadfish.linkest.org/Draft.svg" alt="Bread Fish" class="logo-svg hero-logo" />
+    </div>
+    <h1 data-i18n="hero_title">Bread Fish™ Brand Artwork</h1>
+    <p class="subtitle" data-i18n="hero_subtitle">
+      Bread Fish is the visual brand asset of the Linkest Foundation, combining the
+      imagery of bread and fish to carry the Foundation's ideas and the marks of
+      its projects.
+    </p>
+    <span class="badge" data-i18n="hero_badge">Brand Asset · CC BY-NC-SA 4.0</span>
+    <div class="hero-actions">
+      <a class="btn" href="https://github.com/Linkest-FDT/Bread-Fish" target="_blank" rel="noopener" data-i18n="btn_repo">GitHub Repository</a>
+      <a class="btn ghost" href="https://github.com/Linkest-FDT/Bread-Fish/blob/main/LICENSE" target="_blank" rel="noopener" data-i18n="btn_license">View License</a>
+    </div>
+  </header>
+
+  <!-- Public asset set: every published SVG mark -->
+  <section class="panel">
+    <h2><span class="status-dot"></span><span data-i18n="assets_title">Public Mark Set</span></h2>
+    <p class="hint" data-i18n="assets_hint">These SVG marks are published assets. Any reuse must follow the CC BY-NC-SA 4.0 license and credit the source.</p>
+    <div class="asset-grid" id="asset-grid"></div>
+  </section>
+
+  <!-- License and legal notice -->
+  <section class="panel">
+    <h2><span class="status-dot"></span><span data-i18n="legal_title">License &amp; Legal Notice</span></h2>
+    <div class="legal-list" id="legal-list"></div>
+    <p class="legal-note" data-i18n="legal_note">
+      The "Bread Fish" name, marks and artwork are distinct from the open-source code
+      licenses of Linkest Foundation software. Software repositories remain under their
+      respective code licenses; this page governs the brand artwork only.
+    </p>
+  </section>
+
+  <footer>
+    <span id="copyright">© <span id="copy-year">2026</span> Linkest Foundation™ and its affiliated organizations. All rights reserved.</span>
+    <div class="powered-by">
+      <a href="https://github.com/Linkest-FDT/Bread-Fish" target="_blank" rel="noopener">Bread Fish ↗</a>
+    </div>
+  </footer>
+
+</main>
+
+<script>
+/* ============================================================
+   i18n — 13 languages, same mechanism as the Kernel landing page
+   ============================================================ */
+const languages = [
+  { code: 'en-US', name: 'English', rtl: false, isMachine: false },
+  { code: 'zh-CN', name: '简体中文', rtl: false, isMachine: false },
+  { code: 'zh-TW', name: '繁體中文', rtl: false, isMachine: false },
+  { code: 'ja-JP', name: '日本語', rtl: false, isMachine: true },
+  { code: 'ru-RU', name: 'Русский', rtl: false, isMachine: true },
+  { code: 'de-DE', name: 'Deutsch', rtl: false, isMachine: true },
+  { code: 'fr-FR', name: 'Français', rtl: false, isMachine: true },
+  { code: 'es-ES', name: 'Español', rtl: false, isMachine: true },
+  { code: 'pt-BR', name: 'Português', rtl: false, isMachine: true },
+  { code: 'it-IT', name: 'Italiano', rtl: false, isMachine: true },
+  { code: 'ko-KR', name: '한국어', rtl: false, isMachine: true },
+  { code: 'pl-PL', name: 'Polski', rtl: false, isMachine: true },
+  { code: 'ar-SA', name: 'العربية', rtl: true, isMachine: true }
+];
+
+// Public asset registry: file name on breadfish.linkest.org, display name and description.
+// Descriptions are pulled from the active language dictionary under "assets".
+const ASSETS = [
+  { file: 'Basic.svg',  name: 'Basic'  },
+  { file: 'Kernel.svg', name: 'Kernel' },
+  { file: 'Awards.svg', name: 'Awards' },
+  { file: 'Docs.svg',   name: 'Docs'   },
+  { file: 'Draft.svg',   name: 'Draft' },
+  { file: 'Origin.svg', name: 'Origin' }
+];
+
+const ASSET_BASE = 'https://breadfish.linkest.org/';
+
+const LICENSE_URL = 'https://github.com/Linkest-FDT/Bread-Fish/blob/main/LICENSE';
+const REPO_URL = 'https://github.com/Linkest-FDT/Bread-Fish';
+
+const i18n = {
+  'en-US': {
+    brand: "Bread Fish™ · Brand Assets",
+    hero_title: "Bread Fish™ Brand Artwork",
+    hero_subtitle: "Bread Fish is the visual brand asset of the Linkest Foundation, combining the imagery of bread and fish to carry the Foundation's ideas and the marks of its projects.",
+    hero_badge: "Brand Asset · CC BY-NC-SA 4.0",
+    btn_repo: "GitHub Repository",
+    btn_license: "View License",
+    assets_title: "Public Mark Set",
+    assets_hint: "These SVG marks are published assets. Any reuse must follow the CC BY-NC-SA 4.0 license and credit the source.",
+    legal_title: "License & Legal Notice",
+    legal_note: "The \"Bread Fish\" name, marks and artwork are distinct from the open-source code licenses of Linkest Foundation software. Software repositories remain under their respective code licenses; this page governs the brand artwork only.",
+    machine_trans_notice: "",
+    assets: [
+      { desc: "Foundation primary mark." },
+      { desc: "Kernel disaster-recovery project mark." },
+      { desc: "Honors and awards mark." },
+      { desc: "Documentation mark." },
+      { desc: "Generic brand mark shared across all projects." },
+      { desc: "Origin project mark." }
+    ],
+    legal: [
+      { title: "Open license", desc_html: "The Bread Fish artwork is published under <a href=\"" + LICENSE_URL + "\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA 4.0</a> (Attribution-NonCommercial-ShareAlike 4.0 International): free to share and adapt, with attribution, non-commercial use and share-alike conditions." },
+      { title: "Trademark", desc_html: "“Bread Fish” and its derivative figures are trademarks of the Linkest Foundation." },
+      { title: "Copyright holder", desc_html: "Copyright is held by CLARE-XHL, who separately licenses all rights to the Foundation." },
+      { title: "Registration", desc_html: "Work Registration No. 辽作登字-2026-F-00123230." }
+    ]
+  },
+  'zh-CN': {
+    brand: "Bread Fish™ · 品牌资产",
+    hero_title: "Bread Fish™ 品牌形象",
+    hero_subtitle: "Bread Fish 是 Linkest Foundation 的视觉品牌资产，融合面包与鱼的意象，承载基金会的理念与各项目标识。",
+    hero_badge: "品牌资产 · CC BY-NC-SA 4.0",
+    btn_repo: "GitHub 仓库",
+    btn_license: "查看许可证",
+    assets_title: "公示标识集合",
+    assets_hint: "以下标识为公开发布的 SVG 资产，使用时请遵循 CC BY-NC-SA 4.0 许可证并注明来源。",
+    legal_title: "许可证与法律声明",
+    legal_note: "「Bread Fish」名称、标识与形象独立于 Linkest Foundation 软件的开源代码许可证；软件仓库仍受其各自代码许可证约束，本页面仅规范品牌形象资产。",
+    machine_trans_notice: "",
+    assets: [
+      { desc: "基金会主标识。" },
+      { desc: "Kernel 灾备项目标识。" },
+      { desc: "荣誉奖项标识。" },
+      { desc: "文档标识。" },
+      { desc: "全项目通用品牌标识。" },
+      { desc: "Origin 项目标识。" }
+    ],
+    legal: [
+      { title: "开放许可证", desc_html: "「Bread Fish」形象基于 <a href=\"" + LICENSE_URL + "\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA 4.0</a>（署名-非商业性使用-相同方式共享 4.0 国际）授权使用及发行：可自由分享与改编，须署名、仅限非商业用途，并以相同方式共享。" },
+      { title: "商标", desc_html: "「Bread Fish」及其衍生形象为 Linkest Foundation 的商标。" },
+      { title: "著作权人", desc_html: "著作权由 CLARE-XHL 持有，并单独许可基金会行使全部权利。" },
+      { title: "作品登记号", desc_html: "作品登记号：辽作登字-2026-F-00123230。" }
+    ]
+  },
+  'zh-TW': {
+    brand: "Bread Fish™ · 品牌資產",
+    hero_title: "Bread Fish™ 品牌形象",
+    hero_subtitle: "Bread Fish 是 Linkest Foundation 的視覺品牌資產，融合麵包與魚的意象，承載基金會的理念與各專案標識。",
+    hero_badge: "品牌資產 · CC BY-NC-SA 4.0",
+    btn_repo: "GitHub 倉庫",
+    btn_license: "查看許可證",
+    assets_title: "公示標識集合",
+    assets_hint: "以下標識為公開發布的 SVG 資產，使用時請遵循 CC BY-NC-SA 4.0 許可證並註明來源。",
+    legal_title: "許可證與法律聲明",
+    legal_note: "「Bread Fish」名稱、標識與形象獨立於 Linkest Foundation 軟體的開源代碼許可證；軟體倉庫仍受其各自代碼許可證約束，本頁面僅規範品牌形象資產。",
+    machine_trans_notice: "",
+    assets: [
+      { desc: "基金會主標識。" },
+      { desc: "Kernel 災備專案標識。" },
+      { desc: "榮譽獎項標識。" },
+      { desc: "文件標識。" },
+      { desc: "全專案通用品牌標識。" },
+      { desc: "Origin 專案標識。" }
+    ],
+    legal: [
+      { title: "開放許可證", desc_html: "「Bread Fish」形象基於 <a href=\"" + LICENSE_URL + "\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA 4.0</a>（署名-非商業性使用-相同方式共享 4.0 國際）授權使用及發行：可自由分享與改編，須署名、僅限非商業用途，並以相同方式共享。" },
+      { title: "商標", desc_html: "「Bread Fish」及其衍生形象為 Linkest Foundation 的商標。" },
+      { title: "著作權人", desc_html: "著作權由 CLARE-XHL 持有，並單獨許可基金會行使全部權利。" },
+      { title: "作品登記號", desc_html: "作品登記號：遼作登字-2026-F-00123230。" }
+    ]
+  },
+  'ja-JP': {
+    brand: "Bread Fish™ · ブランド資産",
+    hero_title: "Bread Fish™ ブランドアートワーク",
+    hero_subtitle: "Bread Fish は Linkest Foundation の視覚ブランド資産で、パンと魚の意象を組み合わせ、財団の理念と各プロジェクトのマークを伝えます。",
+    hero_badge: "ブランド資産 · CC BY-NC-SA 4.0",
+    btn_repo: "GitHub リポジトリ",
+    btn_license: "ライセンスを表示",
+    assets_title: "公開マーク一式",
+    assets_hint: "これらの SVG マークは公開資産です。再利用には CC BY-NC-SA 4.0 に従い、出典を明記してください。",
+    legal_title: "ライセンスと法的表示",
+    legal_note: "「Bread Fish」の名称・マーク・アートワークは、Linkest Foundation ソフトウェアのオープンソースライセンスとは別個のものです。各ソフトウェアリポジトリはそれぞれのコードライセンスに従い、本ページはブランドアートワークのみを規制します。",
+    machine_trans_notice: "* 一部の言語は機械翻訳によって提供されています。コミュニティによる修正を歓迎します。",
+    assets: [
+      { desc: "財団のプライマリマーク。" },
+      { desc: "Kernel 災害復旧プロジェクトのマーク。" },
+      { desc: "栄誉・表彰マーク。" },
+      { desc: "ドキュメントマーク。" },
+      { desc: "全プロジェクト共通のブランドマーク。" },
+      { desc: "Origin プロジェクトのマーク。" }
+    ],
+    legal: [
+      { title: "オープンライセンス", desc_html: "Bread Fish アートワークは <a href=\"" + LICENSE_URL + "\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA 4.0</a>（表示-非営利-継承 4.0 国際）で公開されています。共有・改変は自由ですが、帰属表示、非営利、継承条件があります。" },
+      { title: "商標", desc_html: "「Bread Fish」およびその派生形象は Linkest Foundation の商標です。" },
+      { title: "著作権者", desc_html: "著作権は CLARE-XHL が保有し、財団に対して全権利を別途許諾しています。" },
+      { title: "登録番号", desc_html: "作品登録番号：遼作登字-2026-F-00123230。" }
+    ]
+  },
+  'ru-RU': {
+    brand: "Bread Fish™ · Бренд-активы",
+    hero_title: "Фирменная графика Bread Fish™",
+    hero_subtitle: "Bread Fish — визуальный бренд-актив Linkest Foundation, соединяющий образы хлеба и рыбы для передачи идей фонда и меток его проектов.",
+    hero_badge: "Бренд-актив · CC BY-NC-SA 4.0",
+    btn_repo: "Репозиторий GitHub",
+    btn_license: "Лицензия",
+    assets_title: "Публичный набор меток",
+    assets_hint: "Эти SVG-метки являются публичными активами. Любое использование подчиняется лицензии CC BY-NC-SA 4.0 с указанием источника.",
+    legal_title: "Лицензия и правовое уведомление",
+    legal_note: "Название, метки и графика Bread Fish отдельны от лицензий исходного кода ПО Linkest Foundation. Репозитории ПО остаются под своими кодовыми лицензиями; эта страница регулирует только брендовую графику.",
+    machine_trans_notice: "* Некоторые языки предоставлены машинным переводом. Мы приветствуем исправления от сообщества.",
+    assets: [
+      { desc: "Основная метка фонда." },
+      { desc: "Метка проекта аварийного восстановления Kernel." },
+      { desc: "Метка наград и достижений." },
+      { desc: "Метка документации." },
+      { desc: "Общая фирменная метка для всех проектов." },
+      { desc: "Метка проекта Origin." }
+    ],
+    legal: [
+      { title: "Открытая лицензия", desc_html: "Графика Bread Fish опубликована по <a href=\"" + LICENSE_URL + "\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA 4.0</a> (Attribution-NonCommercial-ShareAlike 4.0): свободное распространение и адаптация с указанием авторства, некоммерческим использованием и условием «на тех же условиях»." },
+      { title: "Товарный знак", desc_html: "«Bread Fish» и его производные образы — товарные знаки Linkest Foundation." },
+      { title: "Правообладатель", desc_html: "Авторские права принадлежат CLARE-XHL, который отдельно лицензирует все права фонду." },
+      { title: "Регистрация", desc_html: "Регистрационный номер произведения: 辽作登字-2026-F-00123230." }
+    ]
+  },
+  'de-DE': {
+    brand: "Bread Fish™ · Markenassets",
+    hero_title: "Bread Fish™ Markengrafik",
+    hero_subtitle: "Bread Fish ist das visuelle Markenasset der Linkest Foundation und verbindet Brot- und Fischmotive, um die Ideen der Stiftung und die Marken ihrer Projekte zu tragen.",
+    hero_badge: "Markenasset · CC BY-NC-SA 4.0",
+    btn_repo: "GitHub-Repository",
+    btn_license: "Lizenz ansehen",
+    assets_title: "Öffentlicher Markensatz",
+    assets_hint: "Diese SVG-Marken sind veröffentlichte Assets. Jede Weiterverwendung folgt der CC BY-NC-SA 4.0-Lizenz mit Quellenangabe.",
+    legal_title: "Lizenz & rechtlicher Hinweis",
+    legal_note: "Name, Marken und Grafik von Bread Fish sind von den Open-Source-Code-Lizenzen der Linkest-Foundation-Software getrennt. Software-Repositories bleiben unter ihren jeweiligen Code-Lizenzen; diese Seite regelt nur die Markengrafik.",
+    machine_trans_notice: "* Einige Sprachen werden maschinell übersetzt. Korrekturen aus der Community sind willkommen.",
+    assets: [
+      { desc: "Primäre Marke der Stiftung." },
+      { desc: "Kernel Disaster-Recovery-Projektmarke." },
+      { desc: "Ehrungs- und Auszeichnungsmarke." },
+      { desc: "Dokumentationsmarke." },
+      { desc: "Allgemeine Markenmarke für alle Projekte." },
+      { desc: "Origin-Projektmarke." }
+    ],
+    legal: [
+      { title: "Offene Lizenz", desc_html: "Die Bread-Fish-Grafik steht unter <a href=\"" + LICENSE_URL + "\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA 4.0</a> (Namensnennung-Nicht kommerziell-Weitergabe unter gleichen Bedingungen 4.0): Teilen und Anpassen mit Namensnennung, nicht-kommerzieller Nutzung und Share-alike." },
+      { title: "Marke", desc_html: "„Bread Fish“ und seine abgeleiteten Figuren sind Marken der Linkest Foundation." },
+      { title: "Rechteinhaber", desc_html: "Das Urheberrecht liegt bei CLARE-XHL, der der Stiftung alle Rechte separat einräumt." },
+      { title: "Registrierung", desc_html: "Werk-Registriernummer: 辽作登字-2026-F-00123230." }
+    ]
+  },
+  'fr-FR': {
+    brand: "Bread Fish™ · Actifs de marque",
+    hero_title: "Visuel de marque Bread Fish™",
+    hero_subtitle: "Bread Fish est l'actif visuel de la Linkest Foundation, combinant l'imagerie du pain et du poisson pour porter les idées de la Fondation et les marques de ses projets.",
+    hero_badge: "Actif de marque · CC BY-NC-SA 4.0",
+    btn_repo: "Dépôt GitHub",
+    btn_license: "Voir la licence",
+    assets_title: "Jeu de marques publiques",
+    assets_hint: "Ces marques SVG sont des actifs publiés. Toute réutilisation doit respecter la licence CC BY-NC-SA 4.0 et créditer la source.",
+    legal_title: "Licence & mention légale",
+    legal_note: "Le nom, les marques et le visuel Bread Fish sont distincts des licences de code open-source des logiciels Linkest Foundation. Les dépôts logiciels restent sous leurs licences de code respectives ; cette page régule uniquement le visuel de marque.",
+    machine_trans_notice: "* Certaines langues sont traduites automatiquement. Les corrections de la communauté sont les bienvenues.",
+    assets: [
+      { desc: "Marque principale de la Fondation." },
+      { desc: "Marque du projet de reprise Kernel." },
+      { desc: "Marque des distinctions et récompenses." },
+      { desc: "Marque de documentation." },
+      { desc: "Marque générique commune à tous les projets." },
+      { desc: "Marque du projet Origin." }
+    ],
+    legal: [
+      { title: "Licence ouverte", desc_html: "Le visuel Bread Fish est publié sous <a href=\"" + LICENSE_URL + "\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA 4.0</a> (Attribution-Pas d'utilisation commerciale-Partage dans les mêmes conditions 4.0) : partage et adaptation avec attribution, usage non commercial et partage à l'identique." },
+      { title: "Marque", desc_html: "« Bread Fish » et ses figures dérivées sont des marques de la Linkest Foundation." },
+      { title: "Titulaire des droits", desc_html: "Le droit d'auteur est détenu par CLARE-XHL, qui concède séparément tous les droits à la Fondation." },
+      { title: "Enregistrement", desc_html: "Numéro d'enregistrement de l'œuvre : 辽作登字-2026-F-00123230." }
+    ]
+  },
+  'es-ES': {
+    brand: "Bread Fish™ · Activos de marca",
+    hero_title: "Arte de marca Bread Fish™",
+    hero_subtitle: "Bread Fish es el activo visual de la Linkest Foundation, que combina la imagen del pan y el pescado para transmitir las ideas de la Fundación y las marcas de sus proyectos.",
+    hero_badge: "Activo de marca · CC BY-NC-SA 4.0",
+    btn_repo: "Repositorio GitHub",
+    btn_license: "Ver licencia",
+    assets_title: "Conjunto de marcas públicas",
+    assets_hint: "Estas marcas SVG son activos publicados. Cualquier reutilización debe seguir la licencia CC BY-NC-SA 4.0 y acreditar la fuente.",
+    legal_title: "Licencia y aviso legal",
+    legal_note: "El nombre, las marcas y el arte de Bread Fish son distintos de las licencias de código abierto del software de Linkest Foundation. Los repositorios de software mantienen sus licencias de código; esta página rige únicamente el arte de marca.",
+    machine_trans_notice: "* Algunos idiomas están traducidos automáticamente. Se agradecen las correcciones de la comunidad.",
+    assets: [
+      { desc: "Marca principal de la Fundación." },
+      { desc: "Marca del proyecto de recuperación Kernel." },
+      { desc: "Marca de honores y premios." },
+      { desc: "Marca de documentación." },
+      { desc: "Marca genérica común a todos los proyectos." },
+      { desc: "Marca del proyecto Origin." }
+    ],
+    legal: [
+      { title: "Licencia abierta", desc_html: "El arte de Bread Fish se publica bajo <a href=\"" + LICENSE_URL + "\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA 4.0</a> (Atribución-NoComercial-CompartirIgual 4.0): distribución y adaptación con atribución, uso no comercial y licencia recíproca." },
+      { title: "Marca", desc_html: "« Bread Fish » y sus figuras derivadas son marcas de la Linkest Foundation." },
+      { title: "Titular de los derechos", desc_html: "El derecho de autor pertenece a CLARE-XHL, quien licencia por separado todos los derechos a la Fundación." },
+      { title: "Registro", desc_html: "Número de registro de la obra: 辽作登字-2026-F-00123230." }
+    ]
+  },
+  'pt-BR': {
+    brand: "Bread Fish™ · Ativos de marca",
+    hero_title: "Arte da marca Bread Fish™",
+    hero_subtitle: "Bread Fish é o ativo visual da Linkest Foundation, combinando a imagem de pão e peixe para carregar as ideias da Fundação e as marcas de seus projetos.",
+    hero_badge: "Ativo de marca · CC BY-NC-SA 4.0",
+    btn_repo: "Repositório GitHub",
+    btn_license: "Ver licença",
+    assets_title: "Conjunto de marcas públicas",
+    assets_hint: "Estas marcas SVG são ativos publicados. Qualquer reuso deve seguir a licença CC BY-NC-SA 4.0 e creditar a fonte.",
+    legal_title: "Licença e aviso legal",
+    legal_note: "O nome, as marcas e a arte de Bread Fish são distintos das licenças de código aberto do software da Linkest Foundation. Os repositórios de software mantêm suas licenças de código; esta página governa apenas a arte de marca.",
+    machine_trans_notice: "* Alguns idiomas são traduzidos automaticamente. Correções da comunidade são bem-vindas.",
+    assets: [
+      { desc: "Marca principal da Fundação." },
+      { desc: "Marca do projeto de recuperação Kernel." },
+      { desc: "Marca de honras e prêmios." },
+      { desc: "Marca de documentação." },
+      { desc: "Marca genérica comum a todos os projetos." },
+      { desc: "Marca do projeto Origin." }
+    ],
+    legal: [
+      { title: "Licença aberta", desc_html: "A arte Bread Fish é publicada sob <a href=\"" + LICENSE_URL + "\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA 4.0</a> (Atribuição-NãoCompartilhaIgual 4.0): compartilhamento e adaptação com atribuição, uso não comercial e mesma licença." },
+      { title: "Marca", desc_html: "“Bread Fish” e suas figuras derivadas são marcas da Linkest Foundation." },
+      { title: "Titular dos direitos", desc_html: "Os direitos autorais pertencem a CLARE-XHL, que licencia separadamente todos os direitos à Fundação." },
+      { title: "Registro", desc_html: "Número de registro da obra: 辽作登字-2026-F-00123230." }
+    ]
+  },
+  'it-IT': {
+    brand: "Bread Fish™ · Asset di marca",
+    hero_title: "Grafica di marchio Bread Fish™",
+    hero_subtitle: "Bread Fish è l'asset visivo della Linkest Foundation, che combina le immagini di pane e pesce per portare le idee della Fondazione e i marchi dei suoi progetti.",
+    hero_badge: "Asset di marca · CC BY-NC-SA 4.0",
+    btn_repo: "Repository GitHub",
+    btn_license: "Vedi licenza",
+    assets_title: "Set di marchi pubblici",
+    assets_hint: "Questi marchi SVG sono asset pubblicati. Ogni riutilizzo segue la licenza CC BY-NC-SA 4.0 e accredita la fonte.",
+    legal_title: "Licenza e avviso legale",
+    legal_note: "Nome, marchi e grafica di Bread Fish sono distinti dalle licenze di codice open-source del software Linkest Foundation. I repository software restano sotto le rispettive licenze di codice; questa pagina disciplina solo la grafica di marca.",
+    machine_trans_notice: "* Alcune lingue sono tradotte automaticamente. Le correzioni della community sono benvenute.",
+    assets: [
+      { desc: "Marchio principale della Fondazione." },
+      { desc: "Marchio del progetto di disaster recovery Kernel." },
+      { desc: "Marchio di onorificenze e premi." },
+      { desc: "Marchio della documentazione." },
+      { desc: "Marchio generico comune a tutti i progetti." },
+      { desc: "Marchio del progetto Origin." }
+    ],
+    legal: [
+      { title: "Licenza aperta", desc_html: "La grafica Bread Fish è pubblicata sotto <a href=\"" + LICENSE_URL + "\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA 4.0</a> (Attribuzione-NonCommerciale-Condividi allo stesso modo 4.0): condivisione e adattamento con attribuzione, uso non commerciale e stessa licenza." },
+      { title: "Marchio", desc_html: "“Bread Fish” e le sue figure derivate sono marchi della Linkest Foundation." },
+      { title: "Titolare dei diritti", desc_html: "Il copyright è detenuto da CLARE-XHL, che concede separatamente tutti i diritti alla Fondazione." },
+      { title: "Registrazione", desc_html: "Numero di registrazione dell'opera: 辽作登字-2026-F-00123230." }
+    ]
+  },
+  'ko-KR': {
+    brand: "Bread Fish™ · 브랜드 자산",
+    hero_title: "Bread Fish™ 브랜드 아트워크",
+    hero_subtitle: "Bread Fish는 Linkest Foundation의 시각 브랜드 자산으로, 빵과 물고기 이미지를 결합하여 재단의 이념과 각 프로젝트 마크를 전달합니다.",
+    hero_badge: "브랜드 자산 · CC BY-NC-SA 4.0",
+    btn_repo: "GitHub 저장소",
+    btn_license: "라이선스 보기",
+    assets_title: "공개 마크 세트",
+    assets_hint: "이 SVG 마크는 공개 자산입니다. 재사용 시 CC BY-NC-SA 4.0 라이선스를 따르고 출처를 표기해야 합니다.",
+    legal_title: "라이선스 및 법적 고지",
+    legal_note: "Bread Fish 이름, 마크, 아트워크는 Linkest Foundation 소프트웨어의 오픈소스 코드 라이선스와 별개입니다. 소프트웨어 저장소는 각자 코드 라이선스를 유지하며, 이 페이지는 브랜드 아트워크만 규정합니다.",
+    machine_trans_notice: "* 일부 언어는 기계 번역으로 제공됩니다. 커뮤니티의 수정을 환영합니다.",
+    assets: [
+      { desc: "재단 기본 마크." },
+      { desc: "Kernel 재해 복구 프로젝트 마크." },
+      { desc: "수상 및 영예 마크." },
+      { desc: "문서 마크." },
+      { desc: "전 프로젝트 공용 브랜드 마크." },
+      { desc: "Origin 프로젝트 마크." }
+    ],
+    legal: [
+      { title: "공개 라이선스", desc_html: "Bread Fish 아트워크는 <a href=\"" + LICENSE_URL + "\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA 4.0</a>(저작자표시-비영리-동일조건변경허락 4.0)로 게시됩니다. 공유·적용 시 저작자 표시, 비영리 이용, 동일 조건 공유가 적용됩니다." },
+      { title: "상표", desc_html: "“Bread Fish” 및 파생 이미지는 Linkest Foundation의 상표입니다." },
+      { title: "저작권자", desc_html: "저작권은 CLARE-XHL이 보유하며, 재단에 모든 권리를 별도로 라이선스합니다." },
+      { title: "등록 번호", desc_html: "작품 등록번호: 辽作登字-2026-F-00123230." }
+    ]
+  },
+  'pl-PL': {
+    brand: "Bread Fish™ · Aktywa marki",
+    hero_title: "Grafika marki Bread Fish™",
+    hero_subtitle: "Bread Fish to wizualny aktyw marki Linkest Foundation, łączący wizerunek chleba i ryby, by przekazywać idee Fundacji i marki jej projektów.",
+    hero_badge: "Aktyw marki · CC BY-NC-SA 4.0",
+    btn_repo: "Repozytorium GitHub",
+    btn_license: "Zobacz licencję",
+    assets_title: "Publiczny zestaw znaków",
+    assets_hint: "Te znaki SVG są opublikowanymi aktywami. Ponowne użycie podlega licencji CC BY-NC-SA 4.0 z podaniem źródła.",
+    legal_title: "Licencja i informacja prawna",
+    legal_note: "Nazwa, znaki i grafika Bread Fish są odrębne od licencji kodu open-source oprogramowania Linkest Foundation. Repozytoria oprogramowania pozostają pod swoimi licencjami kodu; ta strona reguluje tylko grafikę marki.",
+    machine_trans_notice: "* Niektóre języki są tłumaczone maszynowo. Poprawki społeczności są mile widziane.",
+    assets: [
+      { desc: "Główny znak Fundacji." },
+      { desc: "Znak projektu odzyskiwania awaryjnego Kernel." },
+      { desc: "Znak wyróżnień i nagród." },
+      { desc: "Znak dokumentacji." },
+      { desc: "Ogólny znak marki wspólny dla wszystkich projektów." },
+      { desc: "Znak projektu Origin." }
+    ],
+    legal: [
+      { title: "Otwarta licencja", desc_html: "Grafika Bread Fish jest opublikowana na <a href=\"" + LICENSE_URL + "\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA 4.0</a> (Uznanie autorstwa-Użycie niekomercyjne-Na tych samych warunkach 4.0): udostępnianie i adaptacja z uznaniem autorstwa, użyciem niekomercyjnym i tymi samymi warunkami." },
+      { title: "Znak towarowy", desc_html: "„Bread Fish” i jego pochodne postacie są znakami towarowymi Linkest Foundation." },
+      { title: "Podmiot praw autorskich", desc_html: "Prawa autorskie posiada CLARE-XHL, który oddzielnie udziela Fundacji wszystkich praw." },
+      { title: "Rejestracja", desc_html: "Numer rejestracji utworu: 辽作登字-2026-F-00123230." }
+    ]
+  },
+  'ar-SA': {
+    brand: "Bread Fish™ · أصول العلامة",
+    hero_title: "أعمال Bread Fish™ الفنية",
+    hero_subtitle: "Bread Fish هو الأصل البصري لهيئة Linkest Foundation، يجمع بين صور الخبز والسمكة لحمل أفكار الهيئة وعلامات مشاريعها.",
+    hero_badge: "أصل العلامة · CC BY-NC-SA 4.0",
+    btn_repo: "مستودع GitHub",
+    btn_license: "عرض الترخيص",
+    assets_title: "مجموعة العلامات العامة",
+    assets_hint: "علامات SVG هذه أصول منشورة. أي إعادة استخدام تخضع لترخيص CC BY-NC-SA 4.0 مع ذكر المصدر.",
+    legal_title: "الترخيص والإشعار القانوني",
+    legal_note: "اسم وعلامات وأعمال Bread Fish منفصلة عن تراخيص الكود مفتوح المصدر لبرمجيات Linkest Foundation. تظل مستودعات البرمجيات تحت تراخيص كودها؛ تحكم هذه الصفحة في أعمال العلامة فقط.",
+    machine_trans_notice: "* بعض اللغات مترجمة آلياً. نرحب بتصحيحات المجتمع.",
+    assets: [
+      { desc: "العلامة الرئيسية للهيئة." },
+      { desc: "علامة مشروع Kernel للتعافي من الكوارث." },
+      { desc: "علامة التكريم والجوائز." },
+      { desc: "علامة التوثيق." },
+      { desc: "علامة علامة تجارية عامة مشتركة بين جميع المشاريع." },
+      { desc: "علامة مشروع Origin." }
+    ],
+    legal: [
+      { title: "ترخيص مفتوح", desc_html: "أعمال Bread Fish الفنية منشورة بموجب <a href=\"" + LICENSE_URL + "\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA 4.0</a> (النسبة-غير التجاري-المشاركة بالمثل 4.0): مشاركة وتكييف مع نسبة المؤلف، واستخدام غير تجاري، وترخيص بالمثل." },
+      { title: "علامة تجارية", desc_html: "« Bread Fish » وصورها المشتقة هي علامات تجارية لهيئة Linkest Foundation." },
+      { title: "مالك حقوق النشر", desc_html: "تعود حقوق النشر إلى CLARE-XHL، الذي يرخص للهيئة جميع الحقوق بشكل منفصل." },
+      { title: "التسجيل", desc_html: "رقم تسجيل العمل: 辽作登字-2026-F-00123230." }
+    ]
+  }
+};
+
+function updateURL(langCode) {
+  const url = new URL(window.location);
+  if (langCode === 'en-US') {
+    url.searchParams.delete('lang');
+  } else {
+    url.searchParams.set('lang', langCode);
+  }
+  window.history.replaceState({ lang: langCode }, '', url);
+}
+
+document.getElementById('lang-btn').addEventListener('click', (e) => {
+  e.stopPropagation();
+  document.getElementById('lang-menu').classList.toggle('show');
+});
+
+document.addEventListener('click', (e) => {
+  const menu = document.getElementById('lang-menu');
+  const btn = document.getElementById('lang-btn');
+  if (menu.classList.contains('show') && !btn.contains(e.target) && !menu.contains(e.target)) {
+    menu.classList.remove('show');
+  }
+});
+
+function t(key) {
+  const lang = document.documentElement.getAttribute('data-lang') || 'en-US';
+  const dict = Object.assign({}, i18n['en-US'], i18n[lang] || {});
+  return dict[key] !== undefined ? dict[key] : i18n['en-US'][key] || key;
+}
+
+// Render the public asset grid from the asset registry and active language dictionary.
+function renderAssetGrid() {
+  const box = document.getElementById('asset-grid');
+  if (!box) return;
+  const lang = document.documentElement.getAttribute('data-lang') || 'en-US';
+  const dict = Object.assign({}, i18n['en-US'], i18n[lang] || {});
+  const descs = dict.assets || [];
+  box.innerHTML = '';
+  ASSETS.forEach((asset, i) => {
+    const desc = (descs[i] && descs[i].desc) || '';
+    const card = document.createElement('div');
+    card.className = 'asset-card';
+    card.innerHTML = `
+      <div class="asset-img">
+        <img src="${ASSET_BASE + asset.file}" alt="${asset.name}" loading="lazy" />
+      </div>
+      <div class="asset-name">${asset.name}</div>
+      <div class="asset-desc"></div>
+      <div class="asset-file">${asset.file}</div>`;
+    card.querySelector('.asset-desc').textContent = desc;
+    box.appendChild(card);
+  });
+}
+
+// Render the license / legal rows. desc_html may contain an anchored license link.
+function renderLegalList() {
+  const box = document.getElementById('legal-list');
+  if (!box) return;
+  const lang = document.documentElement.getAttribute('data-lang') || 'en-US';
+  const dict = Object.assign({}, i18n['en-US'], i18n[lang] || {});
+  const rows = dict.legal || [];
+  box.innerHTML = '';
+  rows.forEach((row) => {
+    const item = document.createElement('div');
+    item.className = 'legal-item';
+    item.innerHTML = `
+      <svg class="legal-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+      </svg>
+      <div class="legal-body">
+        <div class="legal-title"></div>
+        <div class="legal-desc"></div>
+      </div>`;
+    item.querySelector('.legal-title').textContent = row.title;
+    item.querySelector('.legal-desc').innerHTML = row.desc_html;
+    box.appendChild(item);
+  });
+}
+
+function setLanguage(langCode, updateUrl = true) {
+  // Cookie is scoped to the whole linkest.org parent domain (leading dot) so
+  // the preference shared by the main site and Kernel landing page is read
+  // here on breadfish.linkest.org, and vice versa.
+  document.cookie = `linkest_lang=${langCode}; path=/; domain=.linkest.org; max-age=31536000; SameSite=Lax`;
+
+  const langConfig = languages.find(l => l.code === langCode) || languages[0];
+  const dict = Object.assign({}, i18n['en-US'], i18n[langCode] || {});
+
+  document.documentElement.setAttribute('dir', langConfig.rtl ? 'rtl' : 'ltr');
+  document.documentElement.setAttribute('lang', langCode);
+  document.documentElement.setAttribute('data-lang', langCode);
+
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    if (dict[key] !== undefined) el.innerHTML = dict[key];
+  });
+
+  const machineNotice = document.getElementById('machine-notice');
+  if (langConfig.isMachine) {
+    machineNotice.style.display = 'block';
+  } else {
+    machineNotice.style.display = 'none';
+  }
+
+  renderAssetGrid();
+  renderLegalList();
+
+  if (updateUrl) updateURL(langCode);
+  renderMenu(langCode);
+  document.getElementById('lang-menu').classList.remove('show');
+}
+
+function renderMenu(currentLang) {
+  const menu = document.getElementById('lang-menu');
+  menu.innerHTML = '';
+  languages.forEach(lang => {
+    const a = document.createElement('a');
+    a.innerHTML = lang.name + (lang.isMachine ? '<span class="machine-ast">*</span>' : '');
+
+    if (lang.code === currentLang) {
+      a.style.color = 'var(--brand-deep)';
+      a.style.backgroundColor = 'var(--brand-soft)';
+    }
+
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      setLanguage(lang.code);
+    });
+
+    menu.appendChild(a);
+  });
+}
+
+function initLanguage() {
+  const urlParams = new URLSearchParams(window.location.search);
+  const urlLang = urlParams.get('lang');
+  if (urlLang && languages.some(l => l.code === urlLang)) {
+    return urlLang;
+  }
+
+  const match = document.cookie.match(/(^| )linkest_lang=([^;]+)/);
+  if (match) return match[2];
+
+  const browserLang = navigator.language || navigator.userLanguage;
+  const matchedLang = languages.find(l => browserLang.startsWith(l.code.split('-')[0]));
+  return matchedLang ? matchedLang.code : 'en-US';
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  // Auto-update the copyright year to the current calendar year
+  document.getElementById('copy-year').textContent = new Date().getFullYear();
+  const initialLang = initLanguage();
+  setLanguage(initialLang, false);
+});
+</script>
+
+<!-- Machine-translation notice -->
+<div class="footer-notice" id="machine-notice" style="display:none">
+  <span class="ast">*</span> <span data-i18n="machine_trans_notice"></span>
+</div>
+
+</body>
+</html>
